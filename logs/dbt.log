@@ -1,0 +1,710 @@
+[0m11:10:06.951951 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022986535490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002298BBFE750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002298BBFE290>]}
+
+
+============================== 11:10:06.968467 | 7450f121-e485-4712-9234-aee0b19fe743 ==============================
+[0m11:10:06.968467 [info ] [MainThread]: Running with dbt=1.11.7
+[0m11:10:06.969467 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'D:\\Projetos\\dbt-proj', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'D:\\Projetos\\dbt-proj\\logs'}
+[0m11:10:07.455586 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7450f121-e485-4712-9234-aee0b19fe743', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002298B5C6890>]}
+[0m11:10:07.530045 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7450f121-e485-4712-9234-aee0b19fe743', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000229867A5910>]}
+[0m11:10:07.540193 [info ] [MainThread]: Registered adapter: duckdb=1.8.1
+[0m11:10:07.969795 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m11:10:07.971788 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m11:10:07.972788 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '7450f121-e485-4712-9234-aee0b19fe743', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002298B585650>]}
+[0m11:10:10.312198 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on 'clientes' in
+package 'minimal' (models\schema.yml). Arguments to generic tests should be
+nested under the `arguments` property.
+[0m11:10:10.314205 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '7450f121-e485-4712-9234-aee0b19fe743', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002298D476110>]}
+[0m11:10:10.348205 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.minimal.clientes' (models\clientes.sql) depends on a source named 'raw.clientes' which was not found
+[0m11:10:10.349812 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m11:10:10.353976 [debug] [MainThread]: Command `dbt run` failed at 11:10:10.353976 after 3.52 seconds
+[0m11:10:10.355974 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002298BBFE190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002298D37FE50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002298D3C18D0>]}
+[0m11:10:10.355974 [debug] [MainThread]: Flushing usage events
+[0m11:10:11.259860 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:17:26.506036 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5A1B6A150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5A1B6A650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5A1B68510>]}
+
+
+============================== 11:17:26.510624 | a2f52af5-cb43-4e4c-93e1-5d2ede14f248 ==============================
+[0m11:17:26.510624 [info ] [MainThread]: Running with dbt=1.11.7
+[0m11:17:26.512212 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'D:\\Projetos\\dbt-proj', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt test', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'D:\\Projetos\\dbt-proj\\logs'}
+[0m11:17:26.722803 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'a2f52af5-cb43-4e4c-93e1-5d2ede14f248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5A1AFDD50>]}
+[0m11:17:26.777517 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'a2f52af5-cb43-4e4c-93e1-5d2ede14f248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D59C6C56D0>]}
+[0m11:17:26.778547 [info ] [MainThread]: Registered adapter: duckdb=1.8.1
+[0m11:17:27.115241 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m11:17:27.115760 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m11:17:27.117264 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'a2f52af5-cb43-4e4c-93e1-5d2ede14f248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5A1BB9590>]}
+[0m11:17:28.286040 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on 'clientes' in
+package 'minimal' (models\schema.yml). Arguments to generic tests should be
+nested under the `arguments` property.
+[0m11:17:28.286040 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'a2f52af5-cb43-4e4c-93e1-5d2ede14f248', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5A3244390>]}
+[0m11:17:28.319234 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.minimal.clientes' (models\clientes.sql) depends on a source named 'raw.clientes' which was not found
+[0m11:17:28.320249 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m11:17:28.322253 [debug] [MainThread]: Command `dbt test` failed at 11:17:28.322253 after 1.92 seconds
+[0m11:17:28.323249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5A1B63750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5A3332A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5A1C27B50>]}
+[0m11:17:28.325120 [debug] [MainThread]: Flushing usage events
+[0m11:17:29.181597 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:36:29.767696 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273BB09FF10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273BB365990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273BB366250>]}
+
+
+============================== 11:36:29.771779 | ba835184-2c75-47e4-b650-1f8c3d24e7d5 ==============================
+[0m11:36:29.771779 [info ] [MainThread]: Running with dbt=1.11.7
+[0m11:36:29.772784 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'D:\\Projetos\\dbt-proj', 'use_colors': 'True', 'invocation_command': 'dbt run', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'D:\\Projetos\\dbt-proj\\logs'}
+[0m11:36:29.994277 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ba835184-2c75-47e4-b650-1f8c3d24e7d5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273BB36C190>]}
+[0m11:36:30.060843 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'ba835184-2c75-47e4-b650-1f8c3d24e7d5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273B5EA58D0>]}
+[0m11:36:30.062355 [info ] [MainThread]: Registered adapter: duckdb=1.8.1
+[0m11:36:30.427698 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m11:36:30.429208 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m11:36:30.430211 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'ba835184-2c75-47e4-b650-1f8c3d24e7d5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273BB3CED10>]}
+[0m11:36:31.376637 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.minimal.clientes' (models\clientes.sql) depends on a source named 'raw.clientes' which was not found
+[0m11:36:31.379367 [debug] [MainThread]: Command `dbt run` failed at 11:36:31.379367 after 1.71 seconds
+[0m11:36:31.379367 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273BB366F90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273BB3C5F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273BBA5F110>]}
+[0m11:36:31.380414 [debug] [MainThread]: Flushing usage events
+[0m11:36:32.199652 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:37:22.217209 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D7682FE110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D762E1E690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D768371950>]}
+
+
+============================== 11:37:22.221209 | 3a93bb00-20a8-48dd-923f-d5ebc5c39019 ==============================
+[0m11:37:22.221209 [info ] [MainThread]: Running with dbt=1.11.7
+[0m11:37:22.222211 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'D:\\Projetos\\dbt-proj', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'D:\\Projetos\\dbt-proj\\logs'}
+[0m11:37:22.402661 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3a93bb00-20a8-48dd-923f-d5ebc5c39019', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D7683CC050>]}
+[0m11:37:22.452292 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3a93bb00-20a8-48dd-923f-d5ebc5c39019', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D762E44E10>]}
+[0m11:37:22.453295 [info ] [MainThread]: Registered adapter: duckdb=1.8.1
+[0m11:37:22.767455 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m11:37:22.768456 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m11:37:22.769495 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '3a93bb00-20a8-48dd-923f-d5ebc5c39019', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D76874B4D0>]}
+[0m11:37:23.710652 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '3a93bb00-20a8-48dd-923f-d5ebc5c39019', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D7683C7B90>]}
+[0m11:37:23.808926 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Projetos\dbt-proj\target\manifest.json
+[0m11:37:23.829333 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Projetos\dbt-proj\target\semantic_manifest.json
+[0m11:37:24.238249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '3a93bb00-20a8-48dd-923f-d5ebc5c39019', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D768D3B150>]}
+[0m11:37:24.239249 [info ] [MainThread]: Found 2 models, 7 data tests, 455 macros
+[0m11:37:24.239249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3a93bb00-20a8-48dd-923f-d5ebc5c39019', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D7689B7150>]}
+[0m11:37:24.241244 [info ] [MainThread]: 
+[0m11:37:24.242246 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m11:37:24.242246 [info ] [MainThread]: 
+[0m11:37:24.243752 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m11:37:24.248278 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_dev'
+[0m11:37:27.839825 [debug] [ThreadPool]: Using duckdb connection "list_dev"
+[0m11:37:27.840824 [debug] [ThreadPool]: On list_dev: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "connection_name": "list_dev"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where catalog_name = '"dev"'
+    
+  
+  
+[0m11:37:27.841841 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:37:28.307714 [debug] [ThreadPool]: SQL status: OK in 0.466 seconds
+[0m11:37:28.319129 [debug] [ThreadPool]: On list_dev: Close
+[0m11:37:28.324169 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_dev, now create_dev_main)
+[0m11:37:28.343941 [debug] [ThreadPool]: Creating schema "database: "dev"
+schema: "main"
+"
+[0m11:37:28.351458 [debug] [ThreadPool]: Using duckdb connection "create_dev_main"
+[0m11:37:28.352458 [debug] [ThreadPool]: On create_dev_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "connection_name": "create_dev_main"} */
+
+    
+        select type from duckdb_databases()
+        where database_name='dev'
+        and type='sqlite'
+    
+  
+[0m11:37:28.353451 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m11:37:28.381020 [debug] [ThreadPool]: SQL status: OK in 0.028 seconds
+[0m11:37:28.382027 [debug] [ThreadPool]: Using duckdb connection "create_dev_main"
+[0m11:37:28.383027 [debug] [ThreadPool]: On create_dev_main: BEGIN
+[0m11:37:28.384306 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m11:37:28.385319 [debug] [ThreadPool]: Using duckdb connection "create_dev_main"
+[0m11:37:28.386318 [debug] [ThreadPool]: On create_dev_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "connection_name": "create_dev_main"} */
+
+    
+    
+        create schema if not exists "dev"."main"
+    
+[0m11:37:28.388464 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m11:37:28.389398 [debug] [ThreadPool]: On create_dev_main: COMMIT
+[0m11:37:28.390398 [debug] [ThreadPool]: Using duckdb connection "create_dev_main"
+[0m11:37:28.390902 [debug] [ThreadPool]: On create_dev_main: COMMIT
+[0m11:37:28.390902 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m11:37:28.391909 [debug] [ThreadPool]: On create_dev_main: Close
+[0m11:37:28.395019 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_dev_main'
+[0m11:37:28.399914 [debug] [ThreadPool]: Using duckdb connection "list_dev_main"
+[0m11:37:28.400914 [debug] [ThreadPool]: On list_dev_main: BEGIN
+[0m11:37:28.401420 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:37:28.412956 [debug] [ThreadPool]: SQL status: OK in 0.012 seconds
+[0m11:37:28.413949 [debug] [ThreadPool]: Using duckdb connection "list_dev_main"
+[0m11:37:28.414949 [debug] [ThreadPool]: On list_dev_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "connection_name": "list_dev_main"} */
+select
+      'dev' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where table_schema = 'main'
+    and table_catalog = 'dev'
+  
+[0m11:37:28.470862 [debug] [ThreadPool]: SQL status: OK in 0.055 seconds
+[0m11:37:28.471870 [debug] [ThreadPool]: On list_dev_main: ROLLBACK
+[0m11:37:28.484048 [debug] [ThreadPool]: Failed to rollback 'list_dev_main'
+[0m11:37:28.484553 [debug] [ThreadPool]: On list_dev_main: Close
+[0m11:37:28.487970 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3a93bb00-20a8-48dd-923f-d5ebc5c39019', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D768963490>]}
+[0m11:37:28.488644 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:37:28.488644 [debug] [MainThread]: On master: BEGIN
+[0m11:37:28.489665 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:37:28.501898 [debug] [MainThread]: SQL status: OK in 0.012 seconds
+[0m11:37:28.502912 [debug] [MainThread]: On master: COMMIT
+[0m11:37:28.502912 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:37:28.503893 [debug] [MainThread]: On master: COMMIT
+[0m11:37:28.503893 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m11:37:28.503893 [debug] [MainThread]: On master: Close
+[0m11:37:28.515496 [debug] [Thread-1 (]: Began running node model.minimal.clientes
+[0m11:37:28.516013 [info ] [Thread-1 (]: 1 of 2 START sql view model main.clientes ...................................... [RUN]
+[0m11:37:28.517021 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.minimal.clientes'
+[0m11:37:28.518023 [debug] [Thread-1 (]: Began compiling node model.minimal.clientes
+[0m11:37:28.523024 [debug] [Thread-1 (]: Writing injected SQL for node "model.minimal.clientes"
+[0m11:37:28.526019 [debug] [Thread-1 (]: Began executing node model.minimal.clientes
+[0m11:37:28.556158 [debug] [Thread-1 (]: Writing runtime sql for node "model.minimal.clientes"
+[0m11:37:28.558797 [debug] [Thread-1 (]: Using duckdb connection "model.minimal.clientes"
+[0m11:37:28.559856 [debug] [Thread-1 (]: On model.minimal.clientes: BEGIN
+[0m11:37:28.559856 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m11:37:28.573308 [debug] [Thread-1 (]: SQL status: OK in 0.013 seconds
+[0m11:37:28.574323 [debug] [Thread-1 (]: Using duckdb connection "model.minimal.clientes"
+[0m11:37:28.574323 [debug] [Thread-1 (]: On model.minimal.clientes: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "node_id": "model.minimal.clientes"} */
+
+  
+  create view "dev"."main"."clientes__dbt_tmp" as (
+    SELECT 1  AS id, 'Ana'   AS nome, 'SP' AS estado, 1200.00 AS valor
+UNION ALL
+SELECT 2,        'Bruno',          'RJ',           850.00
+UNION ALL
+SELECT 3,        'Carla',          'MG',           2100.00
+UNION ALL
+SELECT 4,        'Diego',          'SP',           430.00
+UNION ALL
+SELECT 5,        'Eva',            'BA',           980.00
+  );
+
+[0m11:37:28.577486 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m11:37:28.582509 [debug] [Thread-1 (]: Using duckdb connection "model.minimal.clientes"
+[0m11:37:28.583509 [debug] [Thread-1 (]: On model.minimal.clientes: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "node_id": "model.minimal.clientes"} */
+alter view "dev"."main"."clientes__dbt_tmp" rename to "clientes"
+[0m11:37:28.585509 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m11:37:28.597018 [debug] [Thread-1 (]: On model.minimal.clientes: COMMIT
+[0m11:37:28.598018 [debug] [Thread-1 (]: Using duckdb connection "model.minimal.clientes"
+[0m11:37:28.598018 [debug] [Thread-1 (]: On model.minimal.clientes: COMMIT
+[0m11:37:28.698829 [debug] [Thread-1 (]: SQL status: OK in 0.100 seconds
+[0m11:37:28.710348 [debug] [Thread-1 (]: Using duckdb connection "model.minimal.clientes"
+[0m11:37:28.711352 [debug] [Thread-1 (]: On model.minimal.clientes: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "node_id": "model.minimal.clientes"} */
+drop view if exists "dev"."main"."clientes__dbt_backup" cascade
+[0m11:37:28.713348 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m11:37:28.715874 [debug] [Thread-1 (]: On model.minimal.clientes: Close
+[0m11:37:28.827809 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a93bb00-20a8-48dd-923f-d5ebc5c39019', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D76A0A2610>]}
+[0m11:37:28.829810 [info ] [Thread-1 (]: 1 of 2 OK created sql view model main.clientes ................................. [[32mOK[0m in 0.30s]
+[0m11:37:28.831313 [debug] [Thread-1 (]: Finished running node model.minimal.clientes
+[0m11:37:28.843899 [debug] [Thread-1 (]: Began running node model.minimal.resumo_por_estado
+[0m11:37:28.843899 [info ] [Thread-1 (]: 2 of 2 START sql view model main.resumo_por_estado ............................. [RUN]
+[0m11:37:28.846089 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.minimal.clientes, now model.minimal.resumo_por_estado)
+[0m11:37:28.847071 [debug] [Thread-1 (]: Began compiling node model.minimal.resumo_por_estado
+[0m11:37:28.850077 [debug] [Thread-1 (]: Writing injected SQL for node "model.minimal.resumo_por_estado"
+[0m11:37:28.851072 [debug] [Thread-1 (]: Began executing node model.minimal.resumo_por_estado
+[0m11:37:28.855604 [debug] [Thread-1 (]: Writing runtime sql for node "model.minimal.resumo_por_estado"
+[0m11:37:28.856597 [debug] [Thread-1 (]: Using duckdb connection "model.minimal.resumo_por_estado"
+[0m11:37:28.857598 [debug] [Thread-1 (]: On model.minimal.resumo_por_estado: BEGIN
+[0m11:37:28.858598 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:37:28.893890 [debug] [Thread-1 (]: SQL status: OK in 0.035 seconds
+[0m11:37:28.893890 [debug] [Thread-1 (]: Using duckdb connection "model.minimal.resumo_por_estado"
+[0m11:37:28.894896 [debug] [Thread-1 (]: On model.minimal.resumo_por_estado: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "node_id": "model.minimal.resumo_por_estado"} */
+
+  
+  create view "dev"."main"."resumo_por_estado__dbt_tmp" as (
+    -- models/resumo_por_estado.sql
+-- Referencia o modelo anterior com ref() — isso é o coração do dbt
+
+SELECT
+    estado,
+    COUNT(*)      AS total_clientes,
+    SUM(valor)    AS receita_total,
+    AVG(valor)    AS ticket_medio
+FROM "dev"."main"."clientes"
+GROUP BY estado
+ORDER BY receita_total DESC
+  );
+
+[0m11:37:28.896896 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m11:37:28.900898 [debug] [Thread-1 (]: Using duckdb connection "model.minimal.resumo_por_estado"
+[0m11:37:28.901898 [debug] [Thread-1 (]: On model.minimal.resumo_por_estado: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "node_id": "model.minimal.resumo_por_estado"} */
+alter view "dev"."main"."resumo_por_estado__dbt_tmp" rename to "resumo_por_estado"
+[0m11:37:28.902939 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m11:37:28.904573 [debug] [Thread-1 (]: On model.minimal.resumo_por_estado: COMMIT
+[0m11:37:28.904573 [debug] [Thread-1 (]: Using duckdb connection "model.minimal.resumo_por_estado"
+[0m11:37:28.904573 [debug] [Thread-1 (]: On model.minimal.resumo_por_estado: COMMIT
+[0m11:37:28.936296 [debug] [Thread-1 (]: SQL status: OK in 0.030 seconds
+[0m11:37:28.938467 [debug] [Thread-1 (]: Using duckdb connection "model.minimal.resumo_por_estado"
+[0m11:37:28.939462 [debug] [Thread-1 (]: On model.minimal.resumo_por_estado: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "node_id": "model.minimal.resumo_por_estado"} */
+drop view if exists "dev"."main"."resumo_por_estado__dbt_backup" cascade
+[0m11:37:28.940454 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m11:37:28.940454 [debug] [Thread-1 (]: On model.minimal.resumo_por_estado: Close
+[0m11:37:29.046454 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a93bb00-20a8-48dd-923f-d5ebc5c39019', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D76A1B7C90>]}
+[0m11:37:29.047520 [info ] [Thread-1 (]: 2 of 2 OK created sql view model main.resumo_por_estado ........................ [[32mOK[0m in 0.20s]
+[0m11:37:29.048518 [debug] [Thread-1 (]: Finished running node model.minimal.resumo_por_estado
+[0m11:37:29.050745 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:37:29.050745 [debug] [MainThread]: On master: BEGIN
+[0m11:37:29.051758 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m11:37:29.074627 [debug] [MainThread]: SQL status: OK in 0.023 seconds
+[0m11:37:29.075627 [debug] [MainThread]: On master: COMMIT
+[0m11:37:29.076625 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:37:29.076625 [debug] [MainThread]: On master: COMMIT
+[0m11:37:29.078623 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m11:37:29.078623 [debug] [MainThread]: On master: Close
+[0m11:37:29.081790 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:37:29.082805 [debug] [MainThread]: Connection 'create_dev_main' was properly closed.
+[0m11:37:29.083804 [debug] [MainThread]: Connection 'list_dev_main' was properly closed.
+[0m11:37:29.084790 [debug] [MainThread]: Connection 'model.minimal.resumo_por_estado' was properly closed.
+[0m11:37:29.084790 [info ] [MainThread]: 
+[0m11:37:29.085789 [info ] [MainThread]: Finished running 2 view models in 0 hours 0 minutes and 4.84 seconds (4.84s).
+[0m11:37:29.086790 [debug] [MainThread]: Command end result
+[0m11:37:29.105873 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Projetos\dbt-proj\target\manifest.json
+[0m11:37:29.108868 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Projetos\dbt-proj\target\semantic_manifest.json
+[0m11:37:29.114919 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Projetos\dbt-proj\target\run_results.json
+[0m11:37:29.115907 [info ] [MainThread]: 
+[0m11:37:29.116906 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m11:37:29.116906 [info ] [MainThread]: 
+[0m11:37:29.117906 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=2
+[0m11:37:29.118907 [debug] [MainThread]: Command `dbt run` succeeded at 11:37:29.118907 after 6.97 seconds
+[0m11:37:29.119907 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D762065050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D762064E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D762065210>]}
+[0m11:37:29.119907 [debug] [MainThread]: Flushing usage events
+[0m11:37:29.910233 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:37:35.454548 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233ECC6A410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233ECC6A910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233ECC6A5D0>]}
+
+
+============================== 11:37:35.458071 | dc4233a5-d225-4c2a-b0c0-689f2c0bb697 ==============================
+[0m11:37:35.458071 [info ] [MainThread]: Running with dbt=1.11.7
+[0m11:37:35.458589 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'D:\\Projetos\\dbt-proj', 'invocation_command': 'dbt test', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'D:\\Projetos\\dbt-proj\\logs'}
+[0m11:37:35.644458 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'dc4233a5-d225-4c2a-b0c0-689f2c0bb697', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233ECCC8F10>]}
+[0m11:37:35.694895 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'dc4233a5-d225-4c2a-b0c0-689f2c0bb697', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233E7735B10>]}
+[0m11:37:35.696902 [info ] [MainThread]: Registered adapter: duckdb=1.8.1
+[0m11:37:36.012014 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m11:37:36.143758 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m11:37:36.143758 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m11:37:36.144758 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m11:37:36.175488 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'dc4233a5-d225-4c2a-b0c0-689f2c0bb697', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233EE13FB90>]}
+[0m11:37:36.230836 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Projetos\dbt-proj\target\manifest.json
+[0m11:37:36.234349 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Projetos\dbt-proj\target\semantic_manifest.json
+[0m11:37:36.310724 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'dc4233a5-d225-4c2a-b0c0-689f2c0bb697', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233EE3DB610>]}
+[0m11:37:36.311722 [info ] [MainThread]: Found 2 models, 7 data tests, 455 macros
+[0m11:37:36.311722 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'dc4233a5-d225-4c2a-b0c0-689f2c0bb697', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233ECC39150>]}
+[0m11:37:36.313729 [info ] [MainThread]: 
+[0m11:37:36.315240 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m11:37:36.315847 [info ] [MainThread]: 
+[0m11:37:36.316857 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m11:37:36.320857 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_dev_main'
+[0m11:37:36.481439 [debug] [ThreadPool]: Using duckdb connection "list_dev_main"
+[0m11:37:36.481439 [debug] [ThreadPool]: On list_dev_main: BEGIN
+[0m11:37:36.482597 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:37:36.498116 [debug] [ThreadPool]: SQL status: OK in 0.015 seconds
+[0m11:37:36.499120 [debug] [ThreadPool]: Using duckdb connection "list_dev_main"
+[0m11:37:36.499120 [debug] [ThreadPool]: On list_dev_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "connection_name": "list_dev_main"} */
+select
+      'dev' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where table_schema = 'main'
+    and table_catalog = 'dev'
+  
+[0m11:37:36.519936 [debug] [ThreadPool]: SQL status: OK in 0.020 seconds
+[0m11:37:36.521936 [debug] [ThreadPool]: On list_dev_main: ROLLBACK
+[0m11:37:36.523443 [debug] [ThreadPool]: Failed to rollback 'list_dev_main'
+[0m11:37:36.523443 [debug] [ThreadPool]: On list_dev_main: Close
+[0m11:37:36.527967 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'dc4233a5-d225-4c2a-b0c0-689f2c0bb697', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233EE091C50>]}
+[0m11:37:36.528976 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:37:36.529977 [debug] [MainThread]: On master: BEGIN
+[0m11:37:36.529977 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:37:36.545029 [debug] [MainThread]: SQL status: OK in 0.015 seconds
+[0m11:37:36.546023 [debug] [MainThread]: On master: COMMIT
+[0m11:37:36.546023 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:37:36.547025 [debug] [MainThread]: On master: COMMIT
+[0m11:37:36.548022 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m11:37:36.549027 [debug] [MainThread]: On master: Close
+[0m11:37:36.557654 [debug] [Thread-1 (]: Began running node test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1
+[0m11:37:36.557654 [info ] [Thread-1 (]: 1 of 7 START test accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR ...... [RUN]
+[0m11:37:36.559160 [debug] [Thread-1 (]: Acquiring new duckdb connection 'test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1'
+[0m11:37:36.560182 [debug] [Thread-1 (]: Began compiling node test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1
+[0m11:37:36.576879 [debug] [Thread-1 (]: Writing injected SQL for node "test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1"
+[0m11:37:36.578871 [debug] [Thread-1 (]: Began executing node test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1
+[0m11:37:36.596664 [debug] [Thread-1 (]: Writing runtime sql for node "test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1"
+[0m11:37:36.598672 [debug] [Thread-1 (]: Using duckdb connection "test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1"
+[0m11:37:36.598672 [debug] [Thread-1 (]: On test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1: BEGIN
+[0m11:37:36.599737 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m11:37:36.612812 [debug] [Thread-1 (]: SQL status: OK in 0.013 seconds
+[0m11:37:36.613824 [debug] [Thread-1 (]: Using duckdb connection "test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1"
+[0m11:37:36.614809 [debug] [Thread-1 (]: On test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "node_id": "test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        estado as value_field,
+        count(*) as n_records
+
+    from "dev"."main"."clientes"
+    group by estado
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'SP','RJ','MG','BA','RS','PR'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:37:36.619348 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m11:37:36.624349 [debug] [Thread-1 (]: On test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1: ROLLBACK
+[0m11:37:36.625359 [debug] [Thread-1 (]: Failed to rollback 'test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1'
+[0m11:37:36.625359 [debug] [Thread-1 (]: On test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1: Close
+[0m11:37:36.628546 [info ] [Thread-1 (]: 1 of 7 PASS accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR ............ [[32mPASS[0m in 0.07s]
+[0m11:37:36.630546 [debug] [Thread-1 (]: Finished running node test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1
+[0m11:37:36.631554 [debug] [Thread-1 (]: Began running node test.minimal.not_null_clientes_id.7a6dddb55d
+[0m11:37:36.632560 [info ] [Thread-1 (]: 2 of 7 START test not_null_clientes_id ......................................... [RUN]
+[0m11:37:36.633544 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.minimal.accepted_values_clientes_estado__SP__RJ__MG__BA__RS__PR.8e99e17fb1, now test.minimal.not_null_clientes_id.7a6dddb55d)
+[0m11:37:36.634554 [debug] [Thread-1 (]: Began compiling node test.minimal.not_null_clientes_id.7a6dddb55d
+[0m11:37:36.642064 [debug] [Thread-1 (]: Writing injected SQL for node "test.minimal.not_null_clientes_id.7a6dddb55d"
+[0m11:37:36.644064 [debug] [Thread-1 (]: Began executing node test.minimal.not_null_clientes_id.7a6dddb55d
+[0m11:37:36.649602 [debug] [Thread-1 (]: Writing runtime sql for node "test.minimal.not_null_clientes_id.7a6dddb55d"
+[0m11:37:36.651601 [debug] [Thread-1 (]: Using duckdb connection "test.minimal.not_null_clientes_id.7a6dddb55d"
+[0m11:37:36.652618 [debug] [Thread-1 (]: On test.minimal.not_null_clientes_id.7a6dddb55d: BEGIN
+[0m11:37:36.653603 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:37:36.668623 [debug] [Thread-1 (]: SQL status: OK in 0.015 seconds
+[0m11:37:36.669629 [debug] [Thread-1 (]: Using duckdb connection "test.minimal.not_null_clientes_id.7a6dddb55d"
+[0m11:37:36.670642 [debug] [Thread-1 (]: On test.minimal.not_null_clientes_id.7a6dddb55d: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "node_id": "test.minimal.not_null_clientes_id.7a6dddb55d"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select id
+from "dev"."main"."clientes"
+where id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:37:36.672628 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m11:37:36.674630 [debug] [Thread-1 (]: On test.minimal.not_null_clientes_id.7a6dddb55d: ROLLBACK
+[0m11:37:36.675629 [debug] [Thread-1 (]: Failed to rollback 'test.minimal.not_null_clientes_id.7a6dddb55d'
+[0m11:37:36.675629 [debug] [Thread-1 (]: On test.minimal.not_null_clientes_id.7a6dddb55d: Close
+[0m11:37:36.678631 [info ] [Thread-1 (]: 2 of 7 PASS not_null_clientes_id ............................................... [[32mPASS[0m in 0.05s]
+[0m11:37:36.680988 [debug] [Thread-1 (]: Finished running node test.minimal.not_null_clientes_id.7a6dddb55d
+[0m11:37:36.681980 [debug] [Thread-1 (]: Began running node test.minimal.not_null_clientes_nome.a1db8e1d6b
+[0m11:37:36.681980 [info ] [Thread-1 (]: 3 of 7 START test not_null_clientes_nome ....................................... [RUN]
+[0m11:37:36.682977 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.minimal.not_null_clientes_id.7a6dddb55d, now test.minimal.not_null_clientes_nome.a1db8e1d6b)
+[0m11:37:36.683982 [debug] [Thread-1 (]: Began compiling node test.minimal.not_null_clientes_nome.a1db8e1d6b
+[0m11:37:36.687982 [debug] [Thread-1 (]: Writing injected SQL for node "test.minimal.not_null_clientes_nome.a1db8e1d6b"
+[0m11:37:36.688982 [debug] [Thread-1 (]: Began executing node test.minimal.not_null_clientes_nome.a1db8e1d6b
+[0m11:37:36.692153 [debug] [Thread-1 (]: Writing runtime sql for node "test.minimal.not_null_clientes_nome.a1db8e1d6b"
+[0m11:37:36.694156 [debug] [Thread-1 (]: Using duckdb connection "test.minimal.not_null_clientes_nome.a1db8e1d6b"
+[0m11:37:36.695154 [debug] [Thread-1 (]: On test.minimal.not_null_clientes_nome.a1db8e1d6b: BEGIN
+[0m11:37:36.696214 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:37:36.710515 [debug] [Thread-1 (]: SQL status: OK in 0.015 seconds
+[0m11:37:36.712517 [debug] [Thread-1 (]: Using duckdb connection "test.minimal.not_null_clientes_nome.a1db8e1d6b"
+[0m11:37:36.713519 [debug] [Thread-1 (]: On test.minimal.not_null_clientes_nome.a1db8e1d6b: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "node_id": "test.minimal.not_null_clientes_nome.a1db8e1d6b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select nome
+from "dev"."main"."clientes"
+where nome is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:37:36.715518 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m11:37:36.718526 [debug] [Thread-1 (]: On test.minimal.not_null_clientes_nome.a1db8e1d6b: ROLLBACK
+[0m11:37:36.718526 [debug] [Thread-1 (]: Failed to rollback 'test.minimal.not_null_clientes_nome.a1db8e1d6b'
+[0m11:37:36.720042 [debug] [Thread-1 (]: On test.minimal.not_null_clientes_nome.a1db8e1d6b: Close
+[0m11:37:36.723068 [info ] [Thread-1 (]: 3 of 7 PASS not_null_clientes_nome ............................................. [[32mPASS[0m in 0.04s]
+[0m11:37:36.725054 [debug] [Thread-1 (]: Finished running node test.minimal.not_null_clientes_nome.a1db8e1d6b
+[0m11:37:36.726051 [debug] [Thread-1 (]: Began running node test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe
+[0m11:37:36.727051 [info ] [Thread-1 (]: 4 of 7 START test not_null_resumo_por_estado_estado ............................ [RUN]
+[0m11:37:36.727051 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.minimal.not_null_clientes_nome.a1db8e1d6b, now test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe)
+[0m11:37:36.728556 [debug] [Thread-1 (]: Began compiling node test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe
+[0m11:37:36.733081 [debug] [Thread-1 (]: Writing injected SQL for node "test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe"
+[0m11:37:36.735078 [debug] [Thread-1 (]: Began executing node test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe
+[0m11:37:36.738156 [debug] [Thread-1 (]: Writing runtime sql for node "test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe"
+[0m11:37:36.740680 [debug] [Thread-1 (]: Using duckdb connection "test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe"
+[0m11:37:36.741201 [debug] [Thread-1 (]: On test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe: BEGIN
+[0m11:37:36.742216 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:37:36.757619 [debug] [Thread-1 (]: SQL status: OK in 0.015 seconds
+[0m11:37:36.757619 [debug] [Thread-1 (]: Using duckdb connection "test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe"
+[0m11:37:36.759123 [debug] [Thread-1 (]: On test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "node_id": "test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select estado
+from "dev"."main"."resumo_por_estado"
+where estado is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:37:36.806529 [debug] [Thread-1 (]: SQL status: OK in 0.047 seconds
+[0m11:37:36.811599 [debug] [Thread-1 (]: On test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe: ROLLBACK
+[0m11:37:36.815281 [debug] [Thread-1 (]: Failed to rollback 'test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe'
+[0m11:37:36.815281 [debug] [Thread-1 (]: On test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe: Close
+[0m11:37:36.821264 [info ] [Thread-1 (]: 4 of 7 PASS not_null_resumo_por_estado_estado .................................. [[32mPASS[0m in 0.09s]
+[0m11:37:36.824781 [debug] [Thread-1 (]: Finished running node test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe
+[0m11:37:36.826804 [debug] [Thread-1 (]: Began running node test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172
+[0m11:37:36.828850 [info ] [Thread-1 (]: 5 of 7 START test not_null_resumo_por_estado_total_clientes .................... [RUN]
+[0m11:37:36.831797 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.minimal.not_null_resumo_por_estado_estado.5e7d1e3cbe, now test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172)
+[0m11:37:36.833807 [debug] [Thread-1 (]: Began compiling node test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172
+[0m11:37:36.843329 [debug] [Thread-1 (]: Writing injected SQL for node "test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172"
+[0m11:37:36.844318 [debug] [Thread-1 (]: Began executing node test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172
+[0m11:37:36.849828 [debug] [Thread-1 (]: Writing runtime sql for node "test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172"
+[0m11:37:36.851831 [debug] [Thread-1 (]: Using duckdb connection "test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172"
+[0m11:37:36.852843 [debug] [Thread-1 (]: On test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172: BEGIN
+[0m11:37:36.853842 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:37:36.868401 [debug] [Thread-1 (]: SQL status: OK in 0.014 seconds
+[0m11:37:36.869402 [debug] [Thread-1 (]: Using duckdb connection "test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172"
+[0m11:37:36.869402 [debug] [Thread-1 (]: On test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "node_id": "test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select total_clientes
+from "dev"."main"."resumo_por_estado"
+where total_clientes is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:37:36.915873 [debug] [Thread-1 (]: SQL status: OK in 0.046 seconds
+[0m11:37:36.919375 [debug] [Thread-1 (]: On test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172: ROLLBACK
+[0m11:37:36.920377 [debug] [Thread-1 (]: Failed to rollback 'test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172'
+[0m11:37:36.921379 [debug] [Thread-1 (]: On test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172: Close
+[0m11:37:36.925382 [info ] [Thread-1 (]: 5 of 7 PASS not_null_resumo_por_estado_total_clientes .......................... [[32mPASS[0m in 0.09s]
+[0m11:37:36.926384 [debug] [Thread-1 (]: Finished running node test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172
+[0m11:37:36.927378 [debug] [Thread-1 (]: Began running node test.minimal.unique_clientes_id.7c3b8da85d
+[0m11:37:36.927378 [info ] [Thread-1 (]: 6 of 7 START test unique_clientes_id ........................................... [RUN]
+[0m11:37:36.929436 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.minimal.not_null_resumo_por_estado_total_clientes.504ba4a172, now test.minimal.unique_clientes_id.7c3b8da85d)
+[0m11:37:36.929436 [debug] [Thread-1 (]: Began compiling node test.minimal.unique_clientes_id.7c3b8da85d
+[0m11:37:36.935458 [debug] [Thread-1 (]: Writing injected SQL for node "test.minimal.unique_clientes_id.7c3b8da85d"
+[0m11:37:36.937445 [debug] [Thread-1 (]: Began executing node test.minimal.unique_clientes_id.7c3b8da85d
+[0m11:37:36.941497 [debug] [Thread-1 (]: Writing runtime sql for node "test.minimal.unique_clientes_id.7c3b8da85d"
+[0m11:37:36.942495 [debug] [Thread-1 (]: Using duckdb connection "test.minimal.unique_clientes_id.7c3b8da85d"
+[0m11:37:36.944495 [debug] [Thread-1 (]: On test.minimal.unique_clientes_id.7c3b8da85d: BEGIN
+[0m11:37:36.944495 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:37:36.961063 [debug] [Thread-1 (]: SQL status: OK in 0.016 seconds
+[0m11:37:36.962063 [debug] [Thread-1 (]: Using duckdb connection "test.minimal.unique_clientes_id.7c3b8da85d"
+[0m11:37:36.962063 [debug] [Thread-1 (]: On test.minimal.unique_clientes_id.7c3b8da85d: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "node_id": "test.minimal.unique_clientes_id.7c3b8da85d"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    id as unique_field,
+    count(*) as n_records
+
+from "dev"."main"."clientes"
+where id is not null
+group by id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:37:36.979531 [debug] [Thread-1 (]: SQL status: OK in 0.016 seconds
+[0m11:37:36.981048 [debug] [Thread-1 (]: On test.minimal.unique_clientes_id.7c3b8da85d: ROLLBACK
+[0m11:37:36.982061 [debug] [Thread-1 (]: Failed to rollback 'test.minimal.unique_clientes_id.7c3b8da85d'
+[0m11:37:36.983072 [debug] [Thread-1 (]: On test.minimal.unique_clientes_id.7c3b8da85d: Close
+[0m11:37:36.986375 [info ] [Thread-1 (]: 6 of 7 PASS unique_clientes_id ................................................. [[32mPASS[0m in 0.06s]
+[0m11:37:36.987399 [debug] [Thread-1 (]: Finished running node test.minimal.unique_clientes_id.7c3b8da85d
+[0m11:37:36.988387 [debug] [Thread-1 (]: Began running node test.minimal.unique_resumo_por_estado_estado.1af32e4f9c
+[0m11:37:36.989391 [info ] [Thread-1 (]: 7 of 7 START test unique_resumo_por_estado_estado .............................. [RUN]
+[0m11:37:36.990389 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.minimal.unique_clientes_id.7c3b8da85d, now test.minimal.unique_resumo_por_estado_estado.1af32e4f9c)
+[0m11:37:36.991387 [debug] [Thread-1 (]: Began compiling node test.minimal.unique_resumo_por_estado_estado.1af32e4f9c
+[0m11:37:36.995428 [debug] [Thread-1 (]: Writing injected SQL for node "test.minimal.unique_resumo_por_estado_estado.1af32e4f9c"
+[0m11:37:36.996952 [debug] [Thread-1 (]: Began executing node test.minimal.unique_resumo_por_estado_estado.1af32e4f9c
+[0m11:37:36.999963 [debug] [Thread-1 (]: Writing runtime sql for node "test.minimal.unique_resumo_por_estado_estado.1af32e4f9c"
+[0m11:37:37.001961 [debug] [Thread-1 (]: Using duckdb connection "test.minimal.unique_resumo_por_estado_estado.1af32e4f9c"
+[0m11:37:37.002466 [debug] [Thread-1 (]: On test.minimal.unique_resumo_por_estado_estado.1af32e4f9c: BEGIN
+[0m11:37:37.003475 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:37:37.019524 [debug] [Thread-1 (]: SQL status: OK in 0.016 seconds
+[0m11:37:37.020500 [debug] [Thread-1 (]: Using duckdb connection "test.minimal.unique_resumo_por_estado_estado.1af32e4f9c"
+[0m11:37:37.021496 [debug] [Thread-1 (]: On test.minimal.unique_resumo_por_estado_estado.1af32e4f9c: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "minimal", "target_name": "dev", "node_id": "test.minimal.unique_resumo_por_estado_estado.1af32e4f9c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    estado as unique_field,
+    count(*) as n_records
+
+from "dev"."main"."resumo_por_estado"
+where estado is not null
+group by estado
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:37:37.029923 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m11:37:37.032633 [debug] [Thread-1 (]: On test.minimal.unique_resumo_por_estado_estado.1af32e4f9c: ROLLBACK
+[0m11:37:37.034205 [debug] [Thread-1 (]: Failed to rollback 'test.minimal.unique_resumo_por_estado_estado.1af32e4f9c'
+[0m11:37:37.035253 [debug] [Thread-1 (]: On test.minimal.unique_resumo_por_estado_estado.1af32e4f9c: Close
+[0m11:37:37.038414 [info ] [Thread-1 (]: 7 of 7 PASS unique_resumo_por_estado_estado .................................... [[32mPASS[0m in 0.05s]
+[0m11:37:37.040008 [debug] [Thread-1 (]: Finished running node test.minimal.unique_resumo_por_estado_estado.1af32e4f9c
+[0m11:37:37.041545 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:37:37.042543 [debug] [MainThread]: On master: BEGIN
+[0m11:37:37.042543 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m11:37:37.058642 [debug] [MainThread]: SQL status: OK in 0.015 seconds
+[0m11:37:37.059644 [debug] [MainThread]: On master: COMMIT
+[0m11:37:37.061131 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:37:37.062050 [debug] [MainThread]: On master: COMMIT
+[0m11:37:37.063655 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m11:37:37.063655 [debug] [MainThread]: On master: Close
+[0m11:37:37.066725 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:37:37.067726 [debug] [MainThread]: Connection 'list_dev_main' was properly closed.
+[0m11:37:37.068724 [debug] [MainThread]: Connection 'test.minimal.unique_resumo_por_estado_estado.1af32e4f9c' was properly closed.
+[0m11:37:37.068724 [info ] [MainThread]: 
+[0m11:37:37.069729 [info ] [MainThread]: Finished running 7 data tests in 0 hours 0 minutes and 0.75 seconds (0.75s).
+[0m11:37:37.071725 [debug] [MainThread]: Command end result
+[0m11:37:37.097065 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Projetos\dbt-proj\target\manifest.json
+[0m11:37:37.101068 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Projetos\dbt-proj\target\semantic_manifest.json
+[0m11:37:37.110162 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Projetos\dbt-proj\target\run_results.json
+[0m11:37:37.111161 [info ] [MainThread]: 
+[0m11:37:37.111161 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m11:37:37.112158 [info ] [MainThread]: 
+[0m11:37:37.113157 [info ] [MainThread]: Done. PASS=7 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=7
+[0m11:37:37.114158 [debug] [MainThread]: Command `dbt test` succeeded at 11:37:37.114158 after 1.73 seconds
+[0m11:37:37.115671 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233E6B8AE10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233EC9A83D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233EAB88090>]}
+[0m11:37:37.116681 [debug] [MainThread]: Flushing usage events
+[0m11:37:38.008107 [debug] [MainThread]: An error was encountered while trying to flush usage events

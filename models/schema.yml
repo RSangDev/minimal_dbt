@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: clientes
+    columns:
+      - name: id
+        data_tests: [not_null, unique]
+      - name: nome
+        data_tests: [not_null]
+      - name: estado
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['SP', 'RJ', 'MG', 'BA', 'RS', 'PR']
+
+  - name: resumo_por_estado
+    columns:
+      - name: estado
+        data_tests: [not_null, unique]
+      - name: total_clientes
+        data_tests: [not_null]
